@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AURORA 2050</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="aurora-bg"></div>
+
+<div id="loader">
+    <h1>Initializing Neural Network...</h1>
+</div>
+
+<header>
+    <div class="logo">AURORA // 2050</div>
+</header>
+
+<section class="hero">
+    <h1>Perception. Verified.</h1>
+    <p>Navigate the future of immersive journalism.</p>
+</section>
+
+<section class="controls">
+    <input type="text" id="search" placeholder="Search Neural Feed..." />
+
+    <div class="categories">
+        <button onclick="filterNews('all')">All</button>
+        <button onclick="filterNews('tech')">Tech</button>
+        <button onclick="filterNews('world')">World</button>
+        <button onclick="filterNews('climate')">Climate</button>
+        <button onclick="filterNews('space')">Space</button>
+        <button onclick="filterNews('ai')">AI</button>
+    </div>
+</section>
+
+<section class="featured">
+    <div class="slider">
+        <div class="slide active">🚀 Mars City Population Hits 1 Million</div>
+        <div class="slide">🤖 AI Elected as Global Policy Advisor</div>
+        <div class="slide">🌊 Climate Reversal System Successful</div>
+    </div>
+</section>
+
+<section class="news-section">
+    <div class="news-grid">
+
+        <div class="card tech" onclick="openModal(this)">
+            <div class="shine"></div>
+            <h3>Quantum AI Breakthrough</h3>
+            <p>Sector: Tech</p>
+            <button onclick="bookmark(event)">★ Bookmark</button>
+        </div>
+
+        <div class="card world" onclick="openModal(this)">
+            <div class="shine"></div>
+            <h3>Global Peace Accord Signed</h3>
+            <p>Sector: World</p>
+            <button onclick="bookmark(event)">★ Bookmark</button>
+        </div>
+
+        <div class="card climate" onclick="openModal(this)">
+            <div class="shine"></div>
+            <h3>Ocean Cooling Activated</h3>
+            <p>Sector: Climate</p>
+            <button onclick="bookmark(event)">★ Bookmark</button>
+        </div>
+
+        <div class="card space" onclick="openModal(this)">
+            <div class="shine"></div>
+            <h3>New Mars Habitat Opened</h3>
+            <p>Sector: Space</p>
+            <button onclick="bookmark(event)">★ Bookmark</button>
+        </div>
+
+        <div class="card ai" onclick="openModal(this)">
+            <div class="shine"></div>
+            <h3>AI Governance Framework</h3>
+            <p>Sector: AI</p>
+            <button onclick="bookmark(event)">★ Bookmark</button>
+        </div>
+
+    </div>
+</section>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p>This is immersive holographic article preview for 2050 journalism.</p>
+    </div>
+</div>
+
+<footer>
+    © 2050 AURORA News Network
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
